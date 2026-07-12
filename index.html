@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lácteos Loza | Sabor y Tradición en Estelí</title>
+    <!-- Tipografía Moderna -->
+    <link href="https://googleapis.com" rel="stylesheet">
+    <style>
+        /* --- IDENTIDAD VISUAL BASADA EN TU LOGOTIPO Y PUBLICIDAD --- */
+        :root {
+            --azul-marino: #1D3557;     /* Color del texto del logo */
+            --azul-celeste: #E0F2F1;    /* Fondo suave del cielo de tu imagen */
+            --rosado-ubre: #E63946;     /* Tono llamativo para botones de acción */
+            --blanco: #FFFFFF;
+            --texto-oscuro: #2C3E50;
+            --whatsapp-green: #25D366;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background-color: var(--blanco);
+            color: var(--texto-oscuro);
+            line-height: 1.6;
+        }
+
+        /* Barra de Navegación / Encabezado */
+        header {
+            background-color: var(--azul-marino);
+            color: var(--blanco);
+            padding: 20px;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        header h1 {
+            font-size: 2.2rem;
+            letter-spacing: 2px;
+            font-weight: 700;
+        }
+
+        /* Banner Principal (Hero Section) */
+        .hero {
+            background-color: var(--azul-celeste);
+            padding: 60px 20px;
+            text-align: center;
+            border-bottom: 4px solid var(--azul-marino);
+        }
+
+        .hero h2 {
+            color: var(--azul-marino);
+            font-size: 2rem;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            max-width: 700px;
+            margin: 0 auto 20px auto;
+            font-size: 1.1rem;
+        }
+
+        .destacado-banner {
+            font-weight: bold;
+            color: var(--azul-marino);
+            background: rgba(255, 255, 255, 0.6);
+            display: inline-block;
+            padding: 8px 15px;
+            border-radius: 20px;
+        }
+
+        /* Contenedor General */
+        .container {
+            padding: 50px 20px;
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+
+        .section-title {
+            text-align: center;
+            color: var(--azul-marino);
+            margin-bottom: 10px;
+            font-size: 2rem;
+        }
+
+        /* Cuadrícula de Productos Lácteos */
+        .grid-productos {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 25px;
+            margin-top: 30px;
+        }
+
+        .card {
+            background: var(--blanco);
+            border: 2px solid var(--azul-celeste);
+            border-radius: 12px;
+            padding: 25px;
+            text-align: center;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+        }
+
+        .card h3 {
+            color: var(--azul-marino);
+            margin-bottom: 12px;
+            font-size: 1.3rem;
+        }
+
+        .card p {
+            font-size: 0.95rem;
+            margin-bottom: 25px;
+            color: #555;
+            height: 70px; /* Alineación del texto */
+        }
+
+        /* Botones Especiales de WhatsApp */
+        .btn-whatsapp {
+            display: inline-block;
+            background-color: var(--whatsapp-green);
+            color: var(--blanco);
+            padding: 12px 20px;
+            text-decoration: none;
+            font-weight: 600;
+            border-radius: 8px;
+            font-size: 0.9rem;
+            transition: background 0.3s;
+            width: 100%;
+        }
+
+        .btn-whatsapp:hover {
+            background-color: #128C7E;
+        }
+
+        /* Bloque de Contacto, Mapa y Horarios Oficiales */
+        .contacto-mapa {
+            background-color: var(--azul-celeste);
+            border-radius: 16px;
+            margin-top: 50px;
+            padding: 40px 30px;
+            border: 2px solid var(--azul-marino);
+        }
+
+        .grid-contacto {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            align-items: center;
+        }
+
+        .info-lista p {
+            margin-bottom: 15px;
+            font-size: 1.05rem;
+        }
+
+        .horario-ruta {
+            color: var(--azul-marino);
+            font-weight: 600;
+        }
+
+        .horario-pedido {
+            color: var(--rosado-ubre);
+            font-weight: 600;
+        }
+
+        .mapa-contenedor {
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+            border: 3px solid var(--blanco);
+        }
+
+        /* Pie de Página (Footer) */
+        footer {
+            background-color: var(--azul-marino);
+            color: var(--blanco);
+            text-align: center;
+            padding: 30px 20px;
+            margin-top: 60px;
+            font-size: 0.95rem;
+        }
+
+        footer p {
+            margin-bottom: 5px;
+        }
+
+        .destaque-amarillo {
+            color: #F4D03F;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Encabezado con Nombre Oficial -->
+    <header>
+        <h1>LACTEOS LOZA</h1>
+    </header>
+
+    <!-- Banner Principal con el Sabor e Identidad de Estelí -->
+    <section class="hero">
+        <h2>Sabor, Frescura y Tradición 🥛</h2>
+        <p>Elaboramos y distribuimos productos de la más alta calidad con leche 100% pura de la región. ¡Llevamos la frescura del campo directo a su pulpería, negocio u hogar!</p>
+        <div class="destacado-banner">📍 Estelí, Nicaragua | 📞 Teléfono de Red: 2713-1072</div>
+    </section>
+
+    <!-- Sección de Productos Lácteos Simplificada -->
+    <main class="container">
+        <h2 class="section-title">Nuestros Productos Lácteos</h2>
+        <p style="text-align: center; color: #666; font-style: italic; max-width: 600px; margin: 0 auto 30px auto;">
+            *Debido a las variaciones naturales del mercado lácteo, nuestros precios se actualizan semanalmente. ¡Consulte el precio exacto de hoy presionando el botón de cada producto!
+        </p>
+
+        <div class="grid-productos">
+            <!-- Producto 1: Queso Mozarella (Protagonista de la imagen) -->
+            <div class="card">
+                <h3>Queso Mozarella</h3>
+                <p>Calidad premium con un fundido e hilado perfecto. Ideal para pizzerías, pupuserías y comidas familiares rápidas.</p>
+                <a href="https://wa.me." target="_blank" class="btn-whatsapp">
+                    🟢 Consultar Precio Semanal
+                </a>
+            </div>
+
+            <!-- Producto 2: Crema Pura -->
+            <div class="card">
+                <h3>Crema Pura</h3>
+                <p>La tradicional crema esteliana: espesa, cremosa y deliciosa. El acompañamiento ideal para maduros y tortillas.</p>
+                <a href="https://wa.me." target="_blank" class="btn-whatsapp">
+                    🟢 Consultar Precio Semanal
+                </a>
+            </div>
+
+            <!-- Producto 3: Yogurt Natural -->
+            <div class="card">
+                <h3>Yogurt Natural</h3>
+                <p>Elaborado de manera artesanal, fresco, saludable y sumamente refrescante. Una excelente opción nutritiva diaria.</p>
+                <a href="https://wa.me." target="_blank" class="btn-whatsapp">
+                    🟢 Consultar Precio Semanal
+                </a>
+            </div>
+
+            <!-- Producto 4: Huevos Frescos -->
+            <div class="card">
+                <h3>Huevos Frescos</h3>
+                <p>Huevos seleccionados cuidadosamente de la granja cada mañana. Máxima frescura por cajilla o docena.</p>
+                <a href="https://wa.me." target="_blank" class="btn-whatsapp">
+                    🟢 Consultar Precio Semanal
+                </a>
+            </div>
+        </div>
+
+        <!-- Bloque Integrado de Horarios, Rutas y Ubicación Exacta -->
+        <div class="contacto-mapa">
+            <h2 class="section-title" style="margin-bottom: 25px; text-align: left;">Horarios y Distribución en Estelí</h2>
+            <div class="grid-contacto">
+                
+                <!-- Datos Operativos Reales -->
+                <div class="info-lista">
+                    <p><strong>📍 Dirección del Centro:</strong> Estelí, Nicaragua (Del Parque Central, 2 cuadras al norte).</p>
+                    <p><strong>🚛 Ruta Ciudad de Estelí:</strong> <span class="horario-ruta">6:00 AM - 5:00 PM</span> (Lunes a Sábado)</p>
+                    <p><strong>📝 Recepción de Pedidos:</strong> <span class="horario-pedido">6:00 AM - 3:00 PM</span> (Para salir a ruta el mismo día)</p>
+                    <p><strong>📞 Teléfono Convencional:</strong> 2713-1072</p>
+                    <p style="margin-bottom: 20px;"><strong>📲 WhatsApp de Ventas Directas:</strong> +505 8812-5476</p>
